@@ -13,13 +13,15 @@ There are 4 basic log levels used:
 to turn on debug logging, you need to edit the configuration.yaml of home assistant and either add or modify the
 ```yaml
 logger:
+    default: info
     logs:
 ```
 adding async_reolink.rest: debug to the end of the list so the support libs know to output debugging information.
 ```yaml
 logger:
-   logs:
-      async_reolink.rest: debug
+    default: info
+    logs:
+        async_reolink.rest: debug
 ```
 
 This will include async_reolink.rest entries in the logs which will include the request sent to all devices and the replies received.
